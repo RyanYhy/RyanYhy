@@ -49,4 +49,4 @@ Habitat · R2R-CE · Matterport3D · VLM APIs · Cartographer · Gazebo
 
 #### ✍️ Writing
 
-Project notes and study logs live on my blog: **[ryan.exp.dog](https://ryan.exp.dog)**
+Project notes and study logs live on my blog: **[ryan.0412.online](https://ryan.0412.online)** (mirror: [ryan.exp.dog](https://ryan.exp.dog))
